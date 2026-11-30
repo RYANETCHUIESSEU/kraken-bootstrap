@@ -53,3 +53,5 @@ Chaque entrée correspond à un contrôle de `make doctor`.
 
 docker build -t kraken-bootstrap .
 docker run --rm -e OUTPUT_DIR=/out -v "${PWD}/out:/out" kraken-bootstrap
+
+Le dossier `out` de ta machine est monté dans le conteneur : le fichier `stations.parquet` y apparaît après l'exécution.

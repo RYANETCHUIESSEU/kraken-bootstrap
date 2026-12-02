@@ -1,3 +1,3 @@
-﻿- Commit deploy dans deployments : dce1a09866ac9ced368e88f61cb04d393df86d3a (poussé par la CI avec la deploy key).
-- Run Airflow success : manual__2026-12-02T09:47:01.128013+00:00.
-- Commit de rollback dans kraken-bootstrap : 792385518e28e7e1dad5deaadda1a4da6938d0fb (git revert par PR, la CI a redéployé l'ancien schedule).
+﻿- Commit deploy dans deployments : a0b5987f8a746d9586a81069544b5b98be5fe92a
+- Run Airflow success : manual__2026-12-02T09:47:01.128013+00:00
+- Commit de rollback dans kraken-bootstrap : 792385518e28e7e1dad5deaadda1a4da6938d0fb
